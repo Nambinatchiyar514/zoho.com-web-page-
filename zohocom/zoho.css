@@ -1,0 +1,198 @@
+img {
+    width: 60px;
+    height: 80px;
+    margin-right: 20px;
+}
+.hero1, .hero2 {
+    text-align: left;
+    margin: 40px 20px;
+    margin-left: 250px;
+    margin-right: 100px;
+    padding-left: 1px;
+    font-size: 20px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+}
+
+nav h1 {
+    margin: 0 15px;
+    font-size: 18px;
+}
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-left: auto; /* pushes this nav to the far right */
+}
+.header-right a {
+    text-decoration: none;
+    color: #181717;
+    padding: 6px 8px;
+    border-radius: 4px;
+}
+
+.header-right a:hover{
+    background-color: #c24c4c;
+}
+/* button styles */
+button {
+    display: block;
+    margin: 24px 0 24px left;
+    padding: 12px 22px;
+    margin-left: 250px;
+    background: linear-gradient(180deg,#f30000 0%,#e90606 100%);
+    color: #fff;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 400;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(3,102,214,0.18);
+    transition: transform .12s ease, box-shadow .12s ease, backgRound .12s;
+   
+}
+/* hover / active / focus */
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(3,102,214,0.22);
+}
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 6px 18px rgba(3,102,214,0.14);
+}
+button:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(0,112,243,0.12);
+}
+
+/* alternative subtle style when you prefer outline button:
+   use .outline-button class on the element instead of global button */
+.outline-button {
+    background: transparent;
+    color: #c70000;
+    border: 1px solid #cfe4ff;
+    box-shadow: none;
+}
+
+/* responsive */
+@media (max-width: 480px) {
+    button {
+        padding: 10px 18px;
+        font-size: 14px;
+        border-radius: 8px;
+    }
+}
+.line{
+    border: #c24c4c 1px solid;
+    width: 30px;
+    margin-left: 250px;
+}
+.heading{
+    display: flex;
+    gap : 30px;
+    margin-left: 60px;
+    color: black;
+    font-size: 20px;
+}
+.picture{
+    margin-left: 100px;
+    width:1000px;
+    height: 400px;
+}
+.logo{
+    margin-left: 30px;
+    width:130px;
+    height: 130px;
+}
+.Searchicon{
+    width:30px;
+    height:30px;
+    margin-right: 40px;
+}
+.language{
+    width:30px;
+    height: 30px;
+    margin-right: 30px;
+}
+.box{
+  width: 360px;
+  background: #fff;
+  border: 1px solid #e7ebf0;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* Title */
+.box h4{
+  margin: 0 0 16px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #6b7280;
+}
+
+/* Each app row */
+.box .item{
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid #f1f3f6;
+  cursor: pointer;
+}
+
+.box .item:last-child{
+  border-bottom: none;
+}
+
+/* Icon */
+.box .item img{
+  width: 28px;
+  height: 28px;
+}
+
+/* Text */
+.box .item h5{
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #000;
+}
+
+.box .item p{
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.4;
+}
+
+/* Right arrow */
+.box .item::after{
+  content: "›";
+  margin-left: auto;
+  font-size: 20px;
+  color: #9ca3af;
+}
+
+/* Hover effect (Zoho feel) */
+.box .item:hover{
+  background: #f9fafb;
+}
+
+/* Bottom link */
+.box .explore{
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid #f1f3f6;
+  font-size: 13px;
+  font-weight: 600;
+  color: #2563eb;
+  cursor: pointer;
+}
+
+
+
